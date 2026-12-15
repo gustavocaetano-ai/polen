@@ -33,3 +33,6 @@ This is a **code sample**: it targets a specific portal's form structure and wil
 
 ## Authorship / Autoria
 I define the requirements, rules and tests in real operation; the code is written with AI assistance (Claude).
+
+## License / Licença
+All rights reserved. See `LICENSE`.
